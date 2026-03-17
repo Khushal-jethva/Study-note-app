@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588642411164",
+    "project_id": "myproject-d645d",
+    "storage_bucket": "myproject-d645d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588642411164:android:d4d7db0e1382e11cb78359",
+        "android_client_info": {
+          "package_name": "com.example.studynotesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgWWP0ZovPN9n8gQElfYiDfIwpqAww8rc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
